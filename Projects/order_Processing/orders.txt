@@ -1,0 +1,12 @@
+Order 001 - Esther - KSh 5,000
+Order 002 - John - KSh 3,000
+Order 003 - Mary - KSh 7,500
+Order 001 - Esther - KSh 5,000
+Order 002 - John - KSh 3,000
+Order 003 - Mary - KSh 7,500
+Order 001 - Esther - KSh 5,000
+Order 002 - John - KSh 3,000
+Order 003 - Mary - KSh 7,500
+Order 001 - Esther - KSh 5,000
+Order 002 - John - KSh 3,000
+Order 003 - Mary - KSh 7,500

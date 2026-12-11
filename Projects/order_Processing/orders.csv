@@ -1,0 +1,5 @@
+order_id,customer,amount,currency
+101,Esther,5000,KES
+102,John,3000,KES
+103,Mary,7500,KES
+104,David,2500,KES
